@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+*,*::after,*::before{
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: azure;
+    background: #23232b;
+    font-family: segoe UI;
+}
+#Form1{
+    border-radius: 8px;
+    box-shadow: 0 0 0 5px rgba(238, 237, 233, 0.2);
+    height: 35rem;
+    width: 25rem;
+    display: flex;
+    flex-direction: column;
+    padding: 2em;
+    background: hsla(0, 29%, 97%, 0.2);
+    
+}
+
+#Form1 > *{
+    margin-top: 3em;
+}
+#Form1 h2{
+    text-align: center;
+    margin-top: 1em;
+    font-size: 3rem;
+    font-family: segoe UI;
+}
+
+#Form1 label{
+    font-size: 1.2rem;
+}
+#Form1 input{
+    margin-top: 1em;
+    padding: 1em;
+    outline: none;
+}
+#Form1 button{
+    font: inherit;
+    font-size: 1rem;
+    color: #23232b;
+    padding: 0.6em;
+    margin: 3em auto;
+    width: 10rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: all .3s;
+}
+#Form1 button:hover{
+    transform: scale(1.1);
+}
